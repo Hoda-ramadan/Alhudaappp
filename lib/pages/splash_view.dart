@@ -14,7 +14,7 @@ class _Splash_viewState extends State<Splash_view> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(const Duration(seconds: 20), () {
+    Future.delayed(const Duration(seconds: 5), () {
       Navigator.pushNamed(context, HomePage.Id_home);
     });
   }
